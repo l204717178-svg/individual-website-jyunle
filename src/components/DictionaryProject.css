@@ -1,0 +1,60 @@
+.dictionary-version { display:flex; justify-content:center; gap:6px; margin:0 auto 18px; }
+.dictionary-version button { padding:8px 18px; color:#89989c; border-radius:20px; border:1px solid #ffffff18; font-size:12px; }
+.dictionary-version button[aria-pressed=true] { background:#b5d7d0; color:#142925; border-color:#b5d7d0; }
+.dictionary-phone { position:relative; width:min(100%, 286px); height:570px; margin:0 auto 20px; border:8px solid #25292c; border-radius:38px; background:linear-gradient(160deg,#e1ecef,#f5f6f8 60%); color:#24343c; overflow:hidden; text-align:left; box-shadow:0 25px 60px #0008; }
+.dictionary-status { display:flex; justify-content:space-between; padding:14px 18px 20px; font-size:10px; }
+.dictionary-search { display:flex; margin:0 12px; padding:10px; gap:8px; background:white; border-radius:18px; }
+.dictionary-search input { width:0; flex:1; border:0; background:transparent; color:#263a43; font-size:14px; outline-offset:3px; }
+.dictionary-search button { font-size:12px; color:#326e86; }
+.dictionary-tabs { display:flex; justify-content:space-around; font-size:12px; padding:20px 8px 15px; color:#869298; }
+.dictionary-tabs button { color:inherit; font-size:inherit; padding-bottom:6px; }
+.dictionary-tabs .selected { color:#263a43; border-bottom:2px solid #437ea3; }
+.dictionary-results { padding:0 12px; }
+.dictionary-card { background:white; border-radius:16px; padding:18px 14px; box-shadow:0 4px 18px #34505d08; }
+.dictionary-card-label { display:flex; justify-content:space-between; font-size:10px; color:#88969d; }
+.dictionary-card-label span { color:#4d8b82; }
+.dictionary-card h3 { font-family:Georgia,serif; font-size:32px; font-weight:400; margin:18px 0 6px; overflow-wrap:anywhere; }
+.dictionary-card .dictionary-fallback { font-size:22px; }
+.dictionary-phonetic { color:#7e9099; font-size:13px; display:flex; align-items:center; gap:14px; }
+.dictionary-phonetic button { color:#437ea3; padding:0 6px; font-size:20px; }
+.dictionary-card p { font-size:14px; margin:18px 0; line-height:1.7; }
+.dictionary-card-foot { border-top:1px solid #eef1f2; padding-top:12px; font-size:10px; color:#8b9aa2; }
+.dictionary-rule, .dictionary-notice { font-size:10px; line-height:1.7; padding:12px 5px; color:#627f82; }
+.dictionary-detail-button { font-size:11px; color:#437ea3; padding:12px 4px; }
+.dictionary-notice { color:#a16944; }
+.dictionary-examples { position:absolute; bottom:26px; left:14px; right:14px; }
+.dictionary-examples > span { font-size:10px; color:#89999e; }
+.dictionary-examples > div { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.dictionary-examples button { font-size:11px; background:#ffffffb0; border:1px solid #dce5e7; border-radius:15px; color:#58717c; padding:5px 9px; }
+.dictionary-homebar { position:absolute; width:80px; height:3px; border-radius:3px; background:#68787c; bottom:8px; left:50%; transform:translateX(-50%); }
+.dictionary-phone button:focus-visible, .dictionary-version button:focus-visible { outline:2px solid #4d9cba; outline-offset:2px; }
+
+/* Match the wallpaper prototype's device geometry and hardware details. */
+.dictionary-phone { width:min(88%, 274px); height:auto; padding:10px; border:1px solid #ffffff57; border-radius:46px; background:linear-gradient(145deg,#24292d,#090b0d 18%,#030405 82%,#20252a); overflow:visible; box-shadow:0 34px 80px #23313857,0 12px 28px #0003,inset 0 0 0 1px #ffffff14; }
+.dictionary-phone::before,.dictionary-phone::after { content:''; position:absolute; left:-3px; width:3px; border-radius:3px 0 0 3px; background:#33383c; }
+.dictionary-phone::before { top:150px; height:62px; }
+.dictionary-phone::after { top:228px; height:96px; }
+.dictionary-speaker { position:absolute; z-index:3; top:17px; left:50%; width:72px; height:5px; border-radius:99px; background:#050607; transform:translateX(-50%); }
+.dictionary-camera { position:absolute; z-index:3; top:15px; left:calc(50% + 49px); width:9px; height:9px; border-radius:50%; background:radial-gradient(circle at 38% 38%,#173e52,#040505 58%); }
+.dictionary-screen { position:relative; aspect-ratio:332 / 738; overflow:hidden; border-radius:32px; isolation:isolate; background:#557581; }
+.dictionary-screen::before { content:''; position:absolute; inset:-15px; z-index:-1; background:linear-gradient(#294d5c8a,#6e889238 40%,#08141938),url('/demos/wallpaper/assets/ocean-rocks.png') center/cover; filter:blur(9px) saturate(.75); }
+.dictionary-status { height:37px; align-items:flex-end; padding:0 18px 8px; color:#ffffffe0; font-size:11px; font-weight:650; }
+.dictionary-system-icons { display:flex; align-items:center; gap:7px; }
+.dictionary-system-icons i { display:block; width:18px; height:9px; border:1px solid white; border-radius:2px; background:linear-gradient(to right,white 65%,transparent 65%); }
+.dictionary-search { margin:10px 14px 0; height:32px; padding:6px 12px; border-radius:999px; background:#f9fafae6; }
+.dictionary-search input { font-size:13px; font-weight:600; }
+.dictionary-search button { color:#24292b; font-weight:600; font-size:11px; }
+.dictionary-tabs { padding:16px 10px 12px; color:#ffffff80; }
+.dictionary-tabs .selected { color:white; border-bottom:2px solid #ff5b58; }
+.dictionary-results { padding:0 14px; max-height:340px; overflow:auto; }
+.dictionary-card { border-radius:16px; padding:16px 15px; background:#eef1f0cc; backdrop-filter:blur(16px); box-shadow:none; }
+.dictionary-card-label { color:#414747; font-size:12px; font-weight:500; }
+.dictionary-card h3 { font-family:inherit; font-size:16px; font-weight:650; color:#f05b55; margin:18px 0 4px; }
+.dictionary-phonetic { display:flex; flex-wrap:wrap; gap:10px; font-size:9px; color:#202628; }
+.dictionary-phonetic > span { display:inline-flex; align-items:center; gap:3px; }
+.dictionary-phonetic button { display:inline-flex; color:#1685ef; padding:0; }
+.dictionary-card p { font-size:10px; color:#606565; line-height:1.7; margin:5px 0 0; white-space:pre-line; }
+.dictionary-rule,.dictionary-detail-button { color:#e3eeee; }
+.dictionary-notice { color:#ffe0ba; }
+.dictionary-examples > span { color:#e0e9e9; }
+.dictionary-homebar { z-index:3; bottom:15px; width:35%; height:4px; background:#ffffff6b; }

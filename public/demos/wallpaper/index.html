@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e9edef" />
+    <title>全搜壁纸 Tab 交互 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="phone" aria-label="全搜壁纸 Tab 手机交互演示">
+        <div class="speaker" aria-hidden="true"></div>
+        <div class="camera" aria-hidden="true"></div>
+
+        <div class="screen" id="screen">
+          <section class="app-page home-page active" id="homePage">
+            <img class="home-wallpaper" src="./assets/ocean-rocks.png" alt="" />
+            <div class="home-shade"></div>
+
+            <header class="system-bar">
+              <span>09:40</span>
+              <div class="system-icons" aria-hidden="true">
+                <span class="wifi">◔</span>
+                <span class="battery"></span>
+              </div>
+            </header>
+
+            <nav class="tabs" aria-label="搜索分类">
+              <button>综合</button>
+              <button>AI</button>
+              <button>百度</button>
+              <button>应用</button>
+              <button class="active">壁纸</button>
+              <button>资</button>
+              <button class="settings-icon" aria-label="设置">⬡</button>
+            </nav>
+
+            <section class="suggestions">
+              <h1>猜你想搜</h1>
+              <div class="suggestion-grid" id="suggestionGrid"></div>
+            </section>
+
+            <form class="search-bar home-search" id="homeSearch">
+              <input
+                id="homeSearchInput"
+                type="text"
+                placeholder="舒适流畅，6到飞起"
+                aria-label="输入壁纸关键词"
+                autocomplete="off"
+              />
+              <span class="scan-icon" aria-hidden="true">⌗</span>
+              <span class="mic-icon" aria-hidden="true">♩</span>
+              <i></i>
+              <button type="submit">搜索</button>
+            </form>
+          </section>
+
+          <section class="app-page results-page" id="resultsPage">
+            <header class="system-bar">
+              <span>09:40</span>
+              <div class="system-icons" aria-hidden="true">
+                <span class="wifi">◔</span>
+                <span class="battery"></span>
+              </div>
+            </header>
+
+            <nav class="tabs tabs-solid" aria-label="搜索分类">
+              <button>综合</button>
+              <button>AI</button>
+              <button>百度</button>
+              <button>应用</button>
+              <button class="active">壁纸</button>
+              <button>资</button>
+              <button class="settings-icon" aria-label="设置">⬡</button>
+            </nav>
+
+            <div class="result-grid" id="resultGrid"></div>
+
+            <form class="search-bar result-search" id="resultSearch">
+              <input id="resultSearchInput" type="text" aria-label="修改壁纸关键词" autocomplete="off" />
+              <button type="button" class="clear-search" id="clearSearch" aria-label="清空">×</button>
+              <i></i>
+              <button type="button" class="cancel-search" id="cancelSearch">取消</button>
+            </form>
+          </section>
+
+          <section class="app-page detail-page" id="detailPage">
+            <div class="detail-feed" id="detailFeed" aria-label="沉浸式壁纸流"></div>
+            <div class="detail-gradient"></div>
+
+            <header class="system-bar detail-status">
+              <span>09:40</span>
+              <div class="system-icons" aria-hidden="true">
+                <span class="wifi">◔</span>
+                <span class="battery"></span>
+              </div>
+            </header>
+
+            <button class="round-action detail-back" id="detailBack" aria-label="返回">‹</button>
+            <button class="round-action detail-search" id="detailSearch" aria-label="搜索">
+              <span aria-hidden="true"></span>
+            </button>
+
+            <aside class="detail-actions">
+              <button class="side-action like-action" id="detailLike" aria-label="点赞">
+                <span class="heart">♥</span>
+                <b id="detailLikeCount">1.4W</b>
+              </button>
+              <button class="side-action" aria-label="收藏">
+                <span class="star">★</span>
+                <b>212</b>
+              </button>
+              <button class="side-action" aria-label="分享">
+                <span class="share">➤</span>
+                <b>19</b>
+              </button>
+            </aside>
+
+            <div class="detail-copy">
+              <span id="detailSource">@国家地理</span>
+              <h2 id="detailTitle">最热与最冷的海</h2>
+            </div>
+
+            <button class="set-wallpaper" id="setWallpaper">设为壁纸</button>
+          </section>
+
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="home-indicator" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+.vivix-project { background:radial-gradient(ellipse at 90% 30%,#12352c66,transparent 50%); }
+.vivix-project .project-main { grid-template-columns:.8fr 1.35fr;gap:42px;align-items:start; }
+.vivix-dashboard { border:1px solid #ffffff20;border-radius:18px;padding:26px;background:linear-gradient(145deg,#182322,#111719);text-align:left;box-shadow:0 24px 70px #0004; }
+.vivix-dashboard-top,.vivix-sample,.vivix-overall,.vivix-detail-heading { display:flex;justify-content:space-between;gap:12px;align-items:center; }
+.vivix-dashboard-top { color:#8fa7a1;font-size:10px;letter-spacing:.08em; }
+.vivix-tabs { display:flex;gap:8px;margin:22px 0 16px; }
+.vivix-tabs button { padding:9px 20px;border:1px solid #ffffff18;border-radius:20px;color:#9aa8a5;font-size:13px; }
+.vivix-tabs button[aria-pressed=true] { color:#12241f;background:#b1e2ce;border-color:#b1e2ce; }
+.vivix-project button:focus-visible { outline:2px solid #b1e2ce;outline-offset:4px; }
+.vivix-sample { justify-content:flex-start;flex-wrap:wrap;gap:16px;font-size:11px;color:#8a9995; }
+.vivix-overall { margin:28px 0 22px; }
+.vivix-overall > div > span { color:#a8b8b1;font-size:12px; }
+.vivix-overall strong { display:block;color:#b1e2ce;font-size:48px;font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1.3;margin-top:6px; }
+.vivix-overall small { font-size:12px;color:#93a19c;letter-spacing:0; }
+.vivix-badge { color:#829b90;font-size:12px;border:1px solid #ffffff14;border-radius:8px;padding:8px; }
+.vivix-bars { display:grid;gap:13px; }
+.vivix-bar-row { display:grid;grid-template-columns:90px 1fr 50px;gap:10px;align-items:center;font-size:11px; }
+.vivix-bar-row > span { color:#a6b2af; }
+.vivix-bar-row strong { text-align:right;color:#dae6df;font-weight:500;font-variant-numeric:tabular-nums; }
+.vivix-track { height:9px;background:#ffffff08;border-radius:9px;overflow:hidden; }
+.vivix-track > div { height:100%;border-radius:9px;transition:width 450ms cubic-bezier(.22,1,.36,1); }
+.base-fill { background:#7789a1; }.lora-fill { background:#a8dcc5; }
+.vivix-dimension-tabs { display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:28px;padding-top:20px;border-top:1px solid #ffffff12; }
+.vivix-dimension-tabs button { color:#85978f;font-size:11px;padding:9px 3px;border-radius:6px; }
+.vivix-dimension-tabs button[aria-pressed=true] { color:#c1e7d5;background:#b1e2ce12; }
+.vivix-detail { padding:20px 0; }.vivix-detail-heading { margin-bottom:20px;flex-wrap:wrap; }
+.vivix-detail-heading h2 { font-size:14px;font-weight:500; }.vivix-detail-heading span { font-size:10px;color:#82978b; }
+.vivix-insight { font-size:12px;line-height:1.8;color:#c7d9cc;border-left:2px solid #91bca4;padding-left:12px; }
+.vivix-method { font-size:10px;color:#81918a;line-height:1.8;margin-top:16px; }
+.vivix-matrix { margin-bottom:42px; }.vivix-section-title h2 { font-size:22px;font-weight:500; }.vivix-section-title p { font-size:12px;color:#89978f;margin:10px 0 24px; }
+.vivix-table-scroll { overflow-x:auto; }.vivix-matrix table { width:100%;border-collapse:collapse;min-width:530px;text-align:center;font-size:13px; }
+.vivix-matrix th,.vivix-matrix td { padding:18px 12px;border-bottom:1px solid #ffffff12; }.vivix-matrix thead th { color:#84958b;font-size:11px;font-weight:400; }.vivix-matrix tbody th { text-align:left; }.vivix-matrix tbody button { color:#c4d0c8;padding:5px; }
+.vivix-matrix td span { display:inline-block;min-width:60px;padding:7px;border-radius:6px;font-variant-numeric:tabular-nums; }.vivix-positive { color:#b1e2ce;background:#a8dcc50c; }.vivix-negative,.vivix-overall strong.vivix-negative { color:#e2b397; }.vivix-matrix .vivix-negative { background:#e2b3970c; }.vivix-neutral { color:#98a39f; }.vivix-active-row { background:#ffffff03; }.vivix-matrix-note { margin-top:14px;color:#798980;font-size:11px; }
+@media(max-width:700px) { .vivix-project .project-main { grid-template-columns:1fr;gap:20px; }.vivix-dashboard { padding:20px 16px; }.vivix-overall strong { font-size:42px; }.vivix-dimension-tabs button { font-size:10px; }.vivix-bar-row { grid-template-columns:82px 1fr 45px;gap:6px; }.vivix-tabs button { padding:9px 17px; } }
+@media(prefers-reduced-motion:reduce) { .vivix-track > div { transition:none; } }

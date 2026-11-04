@@ -15,7 +15,7 @@ const Contact = () => {
                         我目前正在寻找产品经理方向的工作机会。无论您有任何问题，或者只是想打个招呼，请联系我。
                     </p>
                     <a
-                        href="mailto:l1204717178@outlook.com"
+                        href="mailto:1204717178@qq.com"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{
@@ -33,7 +33,7 @@ const Contact = () => {
                         onMouseOver={(e) => e.currentTarget.style.transform = 'scale(1.05)'}
                         onMouseOut={(e) => e.currentTarget.style.transform = 'scale(1)'}
                     >
-                        l1204717178@outlook.com
+                        1204717178@qq.com
                     </a>
                 </motion.div>
             </div>
